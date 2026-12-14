@@ -1,0 +1,4 @@
+split,total_images,positive_images,hard_negatives,multi_class_images,total_target_boxes
+train,7108,4452,2656,132,22413
+valid,914,539,375,12,2017
+test,457,283,174,8,1090

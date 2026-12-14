@@ -1,0 +1,10 @@
+split,class_name,box_count
+test,Apple,405
+test,Banana,174
+test,Orange,511
+train,Apple,5947
+train,Banana,2949
+train,Orange,13517
+valid,Apple,547
+valid,Banana,385
+valid,Orange,1085

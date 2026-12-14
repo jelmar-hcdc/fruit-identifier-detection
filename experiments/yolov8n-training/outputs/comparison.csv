@@ -1,0 +1,3 @@
+model,paradigm,split,map50,map50_95,precision,recall,f1,empty_specificity,model_size_mb,latency_ms,params,ap50_apple,ap50_banana,ap50_orange
+yolov8n,One-Stage YOLO (v8),validation,0.4877,0.3066,0.5728,0.4656,0.5137,0.8632,6.205,3.754,3138489,0.535,0.4942,0.4339
+yolov8n,One-Stage YOLO (v8),test,0.4063,0.2647,0.5297,0.3846,0.4456,0.92,6.205,3.909,3138489,0.4338,0.4304,0.3547

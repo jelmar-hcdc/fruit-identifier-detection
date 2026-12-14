@@ -1,0 +1,18 @@
+Model                  : yolov8n
+Paradigm               : One-Stage YOLO (v8)
+Split                  : validation
+Images                 : 634
+mAP@0.5                : 0.4877
+mAP@0.5:0.95           : 0.3066
+Precision              : 0.5728
+Recall                 : 0.4656
+F1                     : 0.5137
+Empty-Frame Specificity: 0.8632 (82/95)
+Model Size (MB)        : 6.205
+Parameters             : 3,138,489
+Latency (ms/image)     : 3.754
+
+Per-Class AP@0.5:
+  AP@0.5 Apple     : 0.5350
+  AP@0.5 Banana    : 0.4942
+  AP@0.5 Orange    : 0.4339

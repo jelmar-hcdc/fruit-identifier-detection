@@ -1,0 +1,35 @@
+# Agent, AI, and IDE files
+AGENTS.md
+CLAUDE.md
+.codegraph/
+.playwright-mcp/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Python virtual environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+*.cache
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Raw, symlinked preprocessed, and extracted feature datasets
+data/raw/
+data/preprocessed/
+data/features/
+
+# Training scratch runs and large model / document binaries
+runs/
+*.pt
+*.pth
+*.onnx
+*.keras
+*.tflite
+Project_Proposal.docx

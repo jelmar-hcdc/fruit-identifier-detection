@@ -1,0 +1,18 @@
+Model                  : yolo11n
+Paradigm               : One-Stage YOLO (v11 Attention)
+Split                  : validation
+Images                 : 634
+mAP@0.5                : 0.4881
+mAP@0.5:0.95           : 0.3147
+Precision              : 0.6074
+Recall                 : 0.4456
+F1                     : 0.5141
+Empty-Frame Specificity: 0.8316 (79/95)
+Model Size (MB)        : 5.252
+Parameters             : 2,605,369
+Latency (ms/image)     : 3.987
+
+Per-Class AP@0.5:
+  AP@0.5 Apple     : 0.4867
+  AP@0.5 Banana    : 0.5039
+  AP@0.5 Orange    : 0.4738

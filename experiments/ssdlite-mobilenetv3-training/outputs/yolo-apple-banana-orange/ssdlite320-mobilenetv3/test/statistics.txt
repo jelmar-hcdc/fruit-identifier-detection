@@ -1,0 +1,18 @@
+Model                  : ssdlite320-mobilenetv3
+Paradigm               : One-Stage MobileNetV3 SSD
+Split                  : test
+Images                 : 333
+mAP@0.5                : 0.3663
+mAP@0.5:0.95           : 0.2230
+Precision (tau=0.35)  : 0.5048
+Recall (tau=0.35)     : 0.2890
+F1 (tau=0.35)         : 0.3676
+Empty-Frame Specificity: 0.3800 (19/50)
+Model Size (MB)        : 8.795
+Parameters             : 2,234,240
+Latency (ms/image)     : 5.551
+
+Per-Class AP@0.5:
+  AP@0.5 Apple     : 0.3722
+  AP@0.5 Banana    : 0.4845
+  AP@0.5 Orange    : 0.2421

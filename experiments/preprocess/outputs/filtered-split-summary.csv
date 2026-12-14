@@ -1,0 +1,7 @@
+split,is_negative,images,type
+test,0,283,Positive (Target Fruits)
+test,1,50,Hard Negative (0 Target Boxes)
+train,0,4452,Positive (Target Fruits)
+train,1,786,Hard Negative (0 Target Boxes)
+valid,0,539,Positive (Target Fruits)
+valid,1,95,Hard Negative (0 Target Boxes)
